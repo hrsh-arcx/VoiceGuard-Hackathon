@@ -360,8 +360,8 @@ $$R_t = \frac{1}{|W|} \sum_{i \in W} R_{\text{chunk}, i}$$
 
 This project was built with dedication and collaborative effort by:
 
-- **[Ujjwal Kumar](https://github.com/Ujjwalkr0001)**
 - **Harsh Goel**
+- **Ujjwal Kumar**
 - **Kaushtubh Tiwari**
 - **Vedang Bhusne**
 
